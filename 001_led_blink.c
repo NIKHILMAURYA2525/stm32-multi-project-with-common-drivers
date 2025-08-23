@@ -2,7 +2,7 @@
  * 001_led_blink.c
  *
  *  Created on: Mar 12, 2025
- *      Author: ayush
+ *      Author: Nikhil
  */
 #include "stm32f401.h"
 #include<stdint.h>
@@ -33,4 +33,5 @@ int main(void)
      }
 
 }
+
 
